@@ -63,7 +63,7 @@ com.example.kotlinpetmanager/
 
 | Pantalla Principal de la Aplicación |
 | :---: |
-| ![KotlinPet Manager Screen](Captura de pantalla 2026-12-04 182344.png) |
+![KotlinPet Manager Screen](docs/Captura%20de%20pantalla%202026-12-04%20182344.png) |
 
 ---
 
