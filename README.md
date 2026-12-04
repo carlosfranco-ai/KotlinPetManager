@@ -9,8 +9,8 @@
 
 ## 👨‍🎓 Información del Estudiante
 
-- **Nombre Completo:** [Nombre del Estudiante]
-- **Código de Estudiante:** [Código del Estudiante]
+- **Nombre Completo:** [Carlos Ariel Franco Cáceres]
+- **Código de Estudiante:** [1088824007]
 
 ---
 
